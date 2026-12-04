@@ -14,7 +14,7 @@ export function FilterBar({ regions, active, onSelect }: FilterBarProps) {
         className={cn(
           "shrink-0 border border-rule-light px-3 py-1 text-xs font-600 uppercase tracking-wide",
           active === null
-            ? "border-ink bg-ink text-white"
+            ? "border-ink bg-ink text-surface"
             : "text-ink-muted hover:border-ink hover:text-ink"
         )}
       >
@@ -27,7 +27,7 @@ export function FilterBar({ regions, active, onSelect }: FilterBarProps) {
           className={cn(
             "shrink-0 border border-rule-light px-3 py-1 text-xs font-600 uppercase tracking-wide",
             active === region
-              ? "border-ink bg-ink text-white"
+              ? "border-ink bg-ink text-surface"
               : "text-ink-muted hover:border-ink hover:text-ink"
           )}
         >
