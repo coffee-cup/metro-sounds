@@ -19,19 +19,19 @@ export function JingleCard({ jingle, isPlaying, onPlay }: JingleCardProps) {
       className={cn(
         "flex w-full items-start gap-3 border-2 border-rule-light px-4 py-3",
         "text-left",
-        isPlaying && "bg-ink text-white"
+        isPlaying && "bg-ink text-surface"
       )}
     >
       <div
         className={cn(
           "mt-1 flex size-7 shrink-0 items-center justify-center",
-          isPlaying ? "text-white" : "text-ink"
+          isPlaying ? "text-surface" : "text-ink"
         )}
       >
         {isPlaying ? <PauseIcon /> : <PlayIcon />}
       </div>
       <div className="min-w-0 pt-0.5">
-        <p className={cn("text-sm font-600 text-pretty", isPlaying ? "text-white" : "text-ink")}>
+        <p className={cn("text-sm font-600 text-pretty", isPlaying ? "text-surface" : "text-ink")}>
           {jingle.label}
         </p>
         <div className="mt-1 flex items-center gap-1.5">
@@ -39,7 +39,7 @@ export function JingleCard({ jingle, isPlaying, onPlay }: JingleCardProps) {
           <span
             className={cn(
               "text-xs",
-              isPlaying ? "text-white/60" : "text-ink-muted"
+              isPlaying ? "text-surface/60" : "text-ink-muted"
             )}
           >
             {jingle.country ?? jingle.region ?? "Unknown"}

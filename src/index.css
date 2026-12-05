@@ -4,17 +4,21 @@
 @theme {
   --font-display: "Bricolage Grotesque", system-ui, sans-serif;
 
-  --color-surface: #ffffff;
-  --color-ink: #111111;
-  --color-ink-secondary: #555555;
-  --color-ink-muted: #999999;
-  --color-rule: #111111;
-  --color-rule-light: #e0e0e0;
+  --color-surface: light-dark(#ffffff, #171a1d);
+  --color-ink: light-dark(#111111, #f2f3ef);
+  --color-ink-secondary: light-dark(#555555, #c5c9c9);
+  --color-ink-muted: light-dark(#717171, #adb4b5);
+  --color-rule: var(--color-ink);
+  --color-rule-light: light-dark(#e0e0e0, #42494d);
 
-  --color-region-europe: #0055d4;
-  --color-region-asia: #d4002a;
-  --color-region-north-america: #c47a00;
-  --color-region-oceania: #008a5e;
+  --color-region-europe: light-dark(#0055d4, #6ca9ff);
+  --color-region-asia: light-dark(#d4002a, #ff798d);
+  --color-region-north-america: light-dark(#c47a00, #f7bb5e);
+  --color-region-oceania: light-dark(#008a5e, #65d7ac);
+}
+
+:root {
+  color-scheme: light dark;
 }
 
 body {
